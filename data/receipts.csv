@@ -1,0 +1,10 @@
+receipt,person,provider,performed,service,referral,status,recorded
+R1,H01,槐北,2026-06-11,clean,,signed,2026-06-11
+R2,H01,槐北,2026-06-11,bath,,signed,2026-06-11
+R3,H02,槐北,2026-06-21,bath,,signed,2026-06-21
+R4,H06,环南,2026-06-10,bath,,signed,2026-06-11
+R5,H01,槐北,2026-09-24,bath,J1,signed,2026-09-25
+R6,H01,槐北,2026-09-27,bath,J1,signed,2026-09-28
+R7,H03,槐北,2026-09-18,clean,J2,pending,2026-09-19
+R7,H03,槐北,2026-09-18,clean,J2,signed,2026-10-09
+R8,H04,槐北,2026-09-12,clean,,signed,2026-09-12
